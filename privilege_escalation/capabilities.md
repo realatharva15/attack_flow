@@ -8,7 +8,7 @@ here the perl interpreter has the cap_setuid+ep capability set. lets use a one-l
 
 `NOTE: Most of the privesc scenarios with capabilities can be done with oneliners from GTFOBins`
 
-[image]()
+[image](https://github.com/realatharva15/attack_flow/blob/main/images/rubycap.png)
 
 lets say this example where we found a capabilities on /usr/local/bin/ruby. what we can do is that we can use it to change the file permissions of the /etc/shadow file and change the root's hash to our own custom hash in order to get the root access.
 
@@ -17,7 +17,7 @@ lets say this example where we found a capabilities on /usr/local/bin/ruby. what
 ```
 now using `ls -la /etc/shadow` we find out that the permissions of the /etc/shadow file has been changed.
 
-[image2]()
+[image2](https://github.com/realatharva15/attack_flow/blob/main/images/etcpasswd.png)
 
 now we simply generate a custom hash on our kali machine and then edit the file. 
 
@@ -50,5 +50,5 @@ su root
 #enter password as newpassword
 ```
 
-
+[image3](https://github.com/realatharva15/attack_flow/blob/main/images/root.png)
 
